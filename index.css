@@ -1,16 +1,11 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@300;400;600&display=swap');
+
 @font-face {
     font-family: 'TXT';
     src: url('txt.ttf') format('truetype');
     font-weight: normal;
     font-style: normal;
 }
-@font-face {
-    font-family: 'Avenir';
-    src: url('Avenir.ttc') format('truetype');
-    font-weight: normal;
-    font-style: normal;
-}
-
 html, body {
     scrollbar-width: none;
     -ms-overflow-style: none;
@@ -24,7 +19,7 @@ body::-webkit-scrollbar {
 body {
     background-color: #ffffff; /* 100% Weiss */
     color: rgb(0, 0, 0);
-    font-family: 'Avenir', Arial, Helvetica, sans-serif;
+    font-family: Avenir, 'Avenir Next', 'Nunito Sans', Arial, Helvetica, sans-serif;
     font-size: 16px;
     margin: 0;
     display: flex;
@@ -203,7 +198,7 @@ a:hover {
     justify-content: flex-start;
     align-items: flex-start;
     text-align: left;
-    font-family: 'Avenir', Arial, Helvetica, sans-serif;
+    font-family: Avenir, 'Avenir Next', 'Nunito Sans', Arial, Helvetica, sans-serif;
     font-size: 1rem;
     color: #000;
     overflow-y: auto;
