@@ -377,3 +377,57 @@ body.contact-page {
         min-width: 0;
     }
 }
+/* --- Projektseiten (erzeugt von _tools/bygg.py) --- */
+body.projekt-page {
+    display: block;
+    padding: 40px;
+}
+.projekt-container {
+    display: flex;
+    gap: 40px;
+    padding-top: 40px;
+    text-align: left;
+}
+.projekt-text {
+    flex: 1;
+    position: sticky;
+    top: 80px;
+    align-self: flex-start;
+    max-height: calc(100vh - 120px);
+    overflow-y: auto;
+}
+.projekt-text h1 {
+    font-size: 1rem;
+    font-weight: normal;
+    margin: 0;
+}
+.projekt-bilder {
+    flex: 2;
+    display: flex;
+    flex-direction: column;
+    gap: 2vw;
+}
+.projekt-bilder img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+.projekt-link {
+    display: inline-block;
+    margin-top: 1.5em;
+}
+@media (max-width: 800px) {
+    body.projekt-page {
+        padding: 60px 10px 40px 10px;
+    }
+    .projekt-container {
+        flex-direction: column;
+        gap: 20px;
+        padding-top: 20px;
+    }
+    .projekt-text {
+        position: static;
+        max-height: none;
+        overflow: visible;
+    }
+}

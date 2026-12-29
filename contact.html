@@ -2,15 +2,101 @@
 <html lang="de" id="html-root">
 <head>
     <meta charset="utf-8"/>
-    <title id="page-title">LINYER Architektur</title>
-    <meta content="width=device-width, initial-scale=1" name="viewport"/>
-    <meta name="description" content="LINYER ist ein Architekturbüro in Stockholm und Zürich, betrieben von Emma Lindén und Lowis Guyer." />
-    
-    <!-- Open Graph Meta Tags (Social Media) -->
-    <meta property="og:title" content="LINYER Architektur">
-    <meta property="og:description" content="LINYER ist ein Architekturbüro in Stockholm und Zürich, betrieben von Emma Lindén und Lowis Guyer.">
-    <meta property="og:image" content="img/CONTACT_Emma.gif">
-    <meta property="og:url" content="https://linyer.info">
+    <!-- SEO:START (wird von _tools/bygg.py erzeugt) -->
+    <title>Info und Kontakt – LINYER Architektur, Stockholm und Zürich</title>
+    <meta name="description" content="Über LINYER Architektur: Emma Lindén (Architektin SAR/MSA) und Lowis Guyer (Architekt MSc Arch. ETH). Projekte, Lehre, Publikationen und Kontakt.">
+    <link rel="canonical" href="https://linyer.info/contact.html">
+    <link rel="alternate" hreflang="de" href="https://linyer.info/contact.html">
+    <link rel="alternate" hreflang="sv" href="https://linyer.info/sv/contact.html">
+    <link rel="alternate" hreflang="x-default" href="https://linyer.info/contact.html">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Info und Kontakt – LINYER Architektur, Stockholm und Zürich">
+    <meta property="og:description" content="Über LINYER Architektur: Emma Lindén (Architektin SAR/MSA) und Lowis Guyer (Architekt MSc Arch. ETH). Projekte, Lehre, Publikationen und Kontakt.">
+    <meta property="og:image" content="https://linyer.info/img/web/og-linyer.jpg">
+    <meta property="og:url" content="https://linyer.info/contact.html">
+    <meta property="og:locale" content="de_CH">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "@id": "https://linyer.info/#organisation",
+  "name": "LINYER",
+  "alternateName": [
+    "LINYER Architektur",
+    "LINYER Arkitektur"
+  ],
+  "description": "LINYER ist ein Architekturbüro in Stockholm und Zürich. Wir bauen weiter, verwenden wieder und bauen neu mit Holz: Häuser, Sanierungen und Wettbewerbe. Emma Lindén und Lowis Guyer.",
+  "url": "https://linyer.info/",
+  "image": "https://linyer.info/img/web/og-linyer.jpg",
+  "email": "contact@linyer.info",
+  "telephone": "+41 76 220 62 84",
+  "contactPoint": [
+    {
+      "@type": "ContactPoint",
+      "telephone": "+41 76 220 62 84",
+      "email": "contact@linyer.info",
+      "areaServed": "CH",
+      "availableLanguage": [
+        "de",
+        "sv",
+        "en"
+      ]
+    },
+    {
+      "@type": "ContactPoint",
+      "telephone": "+46 76 341 09 01",
+      "email": "contact@linyer.info",
+      "areaServed": "SE",
+      "availableLanguage": [
+        "sv",
+        "de",
+        "en"
+      ]
+    }
+  ],
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Hofwiesenstrasse 191",
+    "postalCode": "8057",
+    "addressLocality": "Zürich",
+    "addressCountry": "CH"
+  },
+  "areaServed": [
+    {
+      "@type": "Country",
+      "name": "Schweden"
+    },
+    {
+      "@type": "Country",
+      "name": "Schweiz"
+    }
+  ],
+  "foundingDate": "2024",
+  "founder": [
+    {
+      "@type": "Person",
+      "name": "Emma Lindén",
+      "jobTitle": "Architektin SAR/MSA",
+      "alumniOf": "KTH Kungliga Tekniska högskolan"
+    },
+    {
+      "@type": "Person",
+      "name": "Lowis Guyer",
+      "jobTitle": "Architekt MSc Arch. ETH",
+      "alumniOf": "ETH Zürich"
+    }
+  ],
+  "knowsAbout": [
+    "Architektur",
+    "Holzbau",
+    "Sanierung",
+    "Umbau",
+    "Wiederverwendung",
+    "Architekturwettbewerbe"
+  ]
+}
+    </script>
+    <!-- SEO:END -->
 
     <link rel="stylesheet" href="index.css">
     <script>
@@ -26,13 +112,11 @@
             document.querySelectorAll('.lang-btn-de').forEach(el => el.classList.toggle('active-lang', lang === 'de'));
             document.querySelectorAll('.lang-btn-sv').forEach(el => el.classList.toggle('active-lang', lang === 'sv'));
             
-            document.getElementById('page-title').textContent = (lang === 'de') ? 'LINYER Architektur' : 'LINYER Arkitektur';
-            localStorage.setItem('linyer_lang', lang);
         }
 
         document.addEventListener('DOMContentLoaded', function() {
-            const savedLang = localStorage.getItem('linyer_lang') || 'de';
-            switchLang(savedLang);
+            // Sprache folgt der Adresse: / ist Deutsch, /sv/ ist Schwedisch
+            switchLang(document.documentElement.lang);
         });
     </script>
 </head>
@@ -52,8 +136,8 @@
             <a href="index.html" class="linyer-tab-link lang-de">PROJEKTE</a>
             <a href="index.html" class="linyer-tab-link lang-sv" style="display:none;">PROJEKT</a>
             <div>
-                <a href="#" onclick="switchLang('de'); return false;" class="linyer-tab-link lang-btn-de active-lang">de.</a>
-                <a href="#" onclick="switchLang('sv'); return false;" class="linyer-tab-link lang-btn-sv">sv.</a>
+                <a href="contact.html" hreflang="de" class="linyer-tab-link lang-btn-de active-lang">de.</a>
+                <a href="sv/contact.html" hreflang="sv" class="linyer-tab-link lang-btn-sv">sv.</a>
             </div>
         </div>
     </div>
@@ -79,17 +163,17 @@
                 
                 <strong>PROJEKTE</strong><br/><br/>
                 2605 Yappa Coffee<br/>Vorstudie und strategische Planung für ein Café, Zürich<br/>Fertiggestellt 2026<br/>Bauherr: Privat<br/><br/>
-                2602 Lepus<br/>Wohnheim mit Gemeinschaftszentrum und Arbeitsstätte, Wigoltingen, Thurgau<br/>Wettbewerb 2026<br/>Bauherr: Stiftung Lebensorte<br/><br/>
-                2506 Zwischen Haus und Dorf<br/>Alters- und Pflegeheim in Fiesch, Wallis<br/>Wettbewerb 2026<br/>Bauherr: Stiftung St.Theodul Fiesch<br/><br/>
+                <a href="projekte/2602-lepus.html">2602 Lepus</a><br/>Wohnheim mit Gemeinschaftszentrum und Arbeitsstätte, Wigoltingen, Thurgau<br/>Wettbewerb 2026<br/>Bauherr: Stiftung Lebensorte<br/><br/>
+                <a href="projekte/2506-zwischen-haus-und-dorf.html">2506 Zwischen Haus und Dorf</a><br/>Alters- und Pflegeheim in Fiesch, Wallis<br/>Wettbewerb 2026<br/>Bauherr: Stiftung St.Theodul Fiesch<br/><br/>
                 2504 Husa<br/>Sanierung eines Blockhauses, Hälsingland<br/>Studie 2025<br/>Bauherr: Privat<br/><br/>
-                2502 Gottsunda skog<br/>Neubauten, Kindergarten und Umbau des Gottsunda Centrum, Uppsala<br/>Wettbewerb 2025<br/>Bauherr: Gemeinde Uppsala / Hemmaplan<br/><br/>
-                2406 Ferienhaus Samun<br/>Renovierung und Bauleitung, Falera, Graubünden<br/>Fertiggestellt 2026<br/>Bauherr: Privat<br/><br/>
-                2403 Der Holländer<br/>Musikschule und Freizeitzentrum, Cham, Zug<br/>Wettbewerb 2024<br/>Architektur mit Dalla Santa Birkeland Arkitekter<br/>Bauherr: Einwohnergemeinde Cham<br/><br/>
+                <a href="projekte/2502-gottsunda-skog.html">2502 Gottsunda skog</a><br/>Neubauten, Kindergarten und Umbau des Gottsunda Centrum, Uppsala<br/>Wettbewerb 2025<br/>Bauherr: Gemeinde Uppsala / Hemmaplan<br/><br/>
+                <a href="projekte/2406-ferienhaus-samun.html">2406 Ferienhaus Samun</a><br/>Renovierung und Bauleitung, Falera, Graubünden<br/>Fertiggestellt 2026<br/>Bauherr: Privat<br/><br/>
+                <a href="projekte/2403-der-hollaender.html">2403 Der Holländer</a><br/>Musikschule und Freizeitzentrum, Cham, Zug<br/>Wettbewerb 2024<br/>Architektur mit Dalla Santa Birkeland Arkitekter<br/>Bauherr: Einwohnergemeinde Cham<br/><br/>
                 2402 Ringelreihe<br/>Doppelkindergarten, Wil, St. Gallen<br/>Wettbewerb 2024<br/>Architektur mit Atikollektiv<br/>Bauherr: Stadt Wil<br/><br/>
                 2401 Wandler<br/>Stadthaus, Romanshorn, Thurgau<br/>Wettbewerb 2024<br/>Bauherr: Stadt Romanshorn<br/><br/>
                 2202 Älvsala<br/>Um- und Anbau eines Ferienhauses, Älvsala, Värmdö<br/>Studie 2022<br/>Bauherr: Privat<br/><br/>
                 2201 Björkvik<br/>Um- und Anbau eines Ferienhauses, Björkvik, Värmdö<br/>Studie 2022<br/>Bauherr: Privat<br/><br/>
-                2101 Haus für zwei Brüder<br/>Ferienhaus in massivem Holz, Idre Fjäll, Dalarna<br/>Fertiggestellt 2025<br/>Bauherr: Privat<br/><br/><br/>
+                <a href="projekte/2101-haus-fuer-zwei-brueder.html">2101 Haus für zwei Brüder</a><br/>Ferienhaus in massivem Holz, Idre Fjäll, Dalarna<br/>Fertiggestellt 2025<br/>Bauherr: Privat<br/><br/><br/>
 
                 <strong>LEHRE</strong><br/><br/>
                 <a href="https://kaijima.arch.ethz.ch/news/call-for-entries-japan-studio-iii-seminar-week-25hs-feldis-veulden/">JAPAN STUDIO 3 "STONE, WOOD, SOIL"</a><br/>Lehrassistent für den Entwurfskurs im Master am Lehrstuhl für Architectural Behaviorology, D-ARCH, ETHZ, 2025<br/><br/>
@@ -127,17 +211,17 @@
 
                 <strong>PROJEKT</strong><br/><br/>
                 2605 Yappa Coffee<br/>Förstudie och strategisk planering av cafe, Zürich<br/>Färdigställt 2026<br/>Beställare: Privat<br/><br/>
-                2602 Lepus<br/>Stödboende med gemenskapscentrum och arbetsplats, Wigoltingen, Thurgau<br/>Tävling 2026<br/>Beställare: Stiftung Lebensorte<br/><br/>
-                2506 Zwischen Haus und Dorf<br/>Äldre- och vårdboende i Fiesch, Wallis<br/>Tävling 2026<br/>Beställare: Stiftung St.Theodul Fiesch<br/><br/>
+                <a href="sv/projekt/2602-lepus.html">2602 Lepus</a><br/>Stödboende med gemenskapscentrum och arbetsplats, Wigoltingen, Thurgau<br/>Tävling 2026<br/>Beställare: Stiftung Lebensorte<br/><br/>
+                <a href="sv/projekt/2506-mellan-hus-och-by.html">2506 Zwischen Haus und Dorf</a><br/>Äldre- och vårdboende i Fiesch, Wallis<br/>Tävling 2026<br/>Beställare: Stiftung St.Theodul Fiesch<br/><br/>
                 2504 Husa<br/>Renovering av ett timmerhus, Hälsingland<br/>Studie 2025<br/>Beställare: Privat<br/><br/>
-                2502 Gottsunda skog <br/>Nya bostäder, förskola och ombyggnad av Gottsunda Centrum, Uppsala<br/>Tävling 2025<br/>Beställare: Uppsala kommun / Hemmaplan<br/><br/>
-                2406 Ferienhaus Samun<br/>Renovering och byggledning, Falera, Graubünden<br/>Färdigställt 2026<br/>Beställare: Privat<br/><br/>
-                2403 Der Holländer<br/>Musikskola och föreningscentrum, Cham, Zug<br/>Tävling 2024<br/>Arkitektur med Dalla Santa Birkeland Arkitekter<br/>Beställare: Einwohnergemeinde Cham<br/><br/>
+                <a href="sv/projekt/2502-gottsunda-skog.html">2502 Gottsunda skog</a><br/>Nya bostäder, förskola och ombyggnad av Gottsunda Centrum, Uppsala<br/>Tävling 2025<br/>Beställare: Uppsala kommun / Hemmaplan<br/><br/>
+                <a href="sv/projekt/2406-fritidshus-samun.html">2406 Ferienhaus Samun</a><br/>Renovering och byggledning, Falera, Graubünden<br/>Färdigställt 2026<br/>Beställare: Privat<br/><br/>
+                <a href="sv/projekt/2403-der-hollander.html">2403 Der Holländer</a><br/>Musikskola och föreningscentrum, Cham, Zug<br/>Tävling 2024<br/>Arkitektur med Dalla Santa Birkeland Arkitekter<br/>Beställare: Einwohnergemeinde Cham<br/><br/>
                 2402 Ringelreihe<br/>Dubbel förskola, Wil, St. Gallen<br/>Tävling 2024<br/>Arkitektur med Atikollektiv<br/>Beställare: Stadt Wil<br/><br/>
                 2401 Wandler<br/>Stadshus, Romanshorn, Thurgau<br/>Tävling 2024<br/>Beställare: Stadt Romanshorn<br/><br/>
                 2202 Älvsala<br/>Om- och tillbyggnad av fritidshus, Älvsala, Värmdö<br/>Studie 2022 <br/>Beställare: Privat<br/><br/>
                 2201 Björkvik<br/>Om- och tillbyggnad av fritidshus, Björkvik, Värmdö<br/>Studie 2022<br/>Beställare: Privat<br/><br/>
-                2101 Hus för två bröder<br/>Fritidshus i massiv timmer, Idre Fjäll, Dalarna<br/>Färdigställt 2025<br/>Beställare: Privat<br/><br/><br/>
+                <a href="sv/projekt/2101-hus-for-tva-broder.html">2101 Hus för två bröder</a><br/>Fritidshus i massiv timmer, Idre Fjäll, Dalarna<br/>Färdigställt 2025<br/>Beställare: Privat<br/><br/><br/>
 
                 <strong>UNDERVISNING</strong><br/><br/>
                 <a href="https://kaijima.arch.ethz.ch/news/call-for-entries-japan-studio-iii-seminar-week-25hs-feldis-veulden/">JAPAN STUDIO 3 "STONE, WOOD, SOIL"</a><br/>Undervisningsassistent för masterkursen i design vid Chair of Architectural Behaviorology, D-ARCH, ETHZ, 2025<br/><br/>
@@ -160,12 +244,12 @@
         
         <!-- Mittlere Spalte (1/3): Bild Emma -->
         <div class="contact-img-col">
-            <img src="img/CONTACT_Emma.gif" alt="Emma Lindén" class="contact-static-img">
+            <img width="1372" height="2000" loading="lazy" decoding="async" src="img/web/CONTACT_Emma.webp" alt="Emma Lindén" class="contact-static-img">
         </div>
 
         <!-- Rechte Spalte (1/3): Bild Lowis -->
         <div class="contact-img-col">
-            <img src="img/CONTACT_Lowis.gif" alt="Lowis Guyer" class="contact-static-img">
+            <img width="1372" height="2000" loading="lazy" decoding="async" src="img/web/CONTACT_Lowis.webp" alt="Lowis Guyer" class="contact-static-img">
         </div>
     </div>
 </body>
