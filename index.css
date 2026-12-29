@@ -395,6 +395,10 @@ body.projekt-page {
     align-self: flex-start;
     max-height: calc(100vh - 120px);
     overflow-y: auto;
+    scrollbar-width: none;
+}
+.projekt-text::-webkit-scrollbar {
+    display: none;
 }
 .projekt-text h1 {
     font-size: 1rem;
