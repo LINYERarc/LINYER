@@ -4,7 +4,8 @@ Dieser Ordner wird nicht veröffentlicht (Ordner mit `_` am Anfang ignoriert Git
 
 ## Was bearbeite ich wo?
 
-- **Texte, Projekte, Bilder:** wie bisher in `index.html` und `contact.html`. Beide Sprachen stehen dort drin.
+- **Bilder und Infoseite:** wie bisher in `index.html` und `contact.html`. Beide Sprachen stehen dort drin.
+- **Projekttexte:** in `_tools/projekttexte.html`, ein Abschnitt pro Projekt, Deutsch und Schwedisch.
 - **Seitentitel, Beschreibungen, Projektnamen:** oben in `_tools/bygg.py` (Abschnitt `TEXTE` und `NAMEN`).
 - **Nicht von Hand bearbeiten:** `sv/`, `projekte/`, `img/web/`, `sitemap.xml`, `robots.txt`
   und den Block zwischen `SEO:START` und `SEO:END`. Diese Dateien erzeugt das Skript.
@@ -22,7 +23,7 @@ Das Skript
 - stellt die Bildpfade in `index.html` und `contact.html` auf die kleinen Bilder um,
 - schreibt Titel, Beschreibung und strukturierte Daten in den Kopf der Seiten,
 - erzeugt die schwedische Version unter `sv/`,
-- erzeugt eine Seite pro Projekt aus den Projekttexten in `index.html`,
+- erzeugt eine Seite pro Projekt aus `_tools/projekttexte.html` und den Bildern in `index.html`,
 - aktualisiert `sitemap.xml` und `robots.txt`.
 
 Neues Bild: Original in `img/` legen und wie gewohnt mit `<img src="img/NAME.png" ...>` einbinden,

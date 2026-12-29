@@ -2,7 +2,8 @@
 """
 Baut die Zusatzdateien für linyer.info.
 
-Quelle sind index.html und contact.html (Deutsch, mit beiden Sprachen drin).
+Quelle sind index.html und contact.html (Deutsch, mit beiden Sprachen drin)
+und _tools/projekttexte.html (Texte der Projektseiten).
 Das Skript erzeugt daraus:
   - img/web/*.webp      verkleinerte Bilder (Originale in img/ bleiben unverändert)
   - SEO-Block im <head> von index.html und contact.html
@@ -164,7 +165,8 @@ def og_bild():
 # ---------------------------------------------------------------- Projekte aus index.html lesen
 def projekte_lesen(index):
     projekte = {}
-    for m in re.finditer(r"group === '(\d+)'\) \{\s*textSide\.innerHTML = `(.*?)`;", index, re.S):
+    texte = open('_tools/projekttexte.html', encoding='utf-8').read()
+    for m in re.finditer(r'<section data-nr="(\d+)">(.*?)</section>', texte, re.S):
         nr, block = m.group(1), m.group(2)
         de = re.search(r'<div class="lang-de-block">(.*?)</div>', block, re.S).group(1)
         sv = re.search(r'<div class="lang-sv-block"[^>]*>(.*?)</div>', block, re.S).group(1)
