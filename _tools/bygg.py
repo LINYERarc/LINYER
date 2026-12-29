@@ -383,7 +383,6 @@ def projektseite(nr, lang, text, bilder):
         <article class="projekt-text">
             <h1>{html.escape(zeilen(text)[0])}</h1>
             {rest}
-            <p><a href="{('../' if lang == 'de' else '../')}index.html">{t['zurueck']}</a></p>
         </article>
         <div class="projekt-bilder">
 {chr(10).join(bild_html)}
