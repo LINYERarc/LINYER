@@ -95,6 +95,19 @@ a:hover {
 .active-lang {
     color: red !important;
 }
+/* E-Mail und Sprachwahl etwas kleiner, gleich gross */
+.linyer-tab-left > div,
+.linyer-tab-right > div,
+.linyer-tab-right > div .linyer-tab-link {
+    font-size: 0.8rem;
+}
+/* Kopfzeile beim Runterscrollen ausblenden (kopfzeile.js) */
+.linyer-tab {
+    transition: transform 0.3s ease;
+}
+.linyer-tab.versteckt {
+    transform: translateY(-100%);
+}
 
 /* --- Bilderraster Styles (Galerie / Index) --- */
 .img-columns {
@@ -307,6 +320,11 @@ body.contact-page {
     .linyer-tab-right {
         margin-right: 6px;
         font-size: 0.75rem;
+    }
+    .linyer-tab-left > div,
+    .linyer-tab-right > div,
+    .linyer-tab-right > div .linyer-tab-link {
+        font-size: 0.65rem;
     }
     body {
         padding: 60px 10px 40px 10px;

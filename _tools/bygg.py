@@ -375,6 +375,7 @@ def projektseite(nr, lang, text, bilder):
     <meta charset="utf-8"/>
     <meta content="width=device-width, initial-scale=1" name="viewport"/>
 {seo}    <link rel="stylesheet" href="{hoch}index.css">
+    <script src="{hoch}kopfzeile.js" defer></script>
 </head>
 <body class="projekt-page">
 <!-- Diese Seite wird von _tools/bygg.py aus index.html erzeugt. Änderungen am Text bitte dort machen. -->
